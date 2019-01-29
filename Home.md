@@ -8,10 +8,10 @@
 </ul>
 <h3>Sprint backlog</h3>
 <ol>
-<li>As a gamer I want moveable sprites so that the game is not boring.</li>
-<li>As a gamer I want start button so that I can start the game when I'm ready.</li>
-<li>As a gamer I want background image so that my game is nice looking.</li>
-<li>As a gamer I want obstacles so that there is more to do in the game.</li>
+<li>As a player I want moveable sprites so that the game is not boring.</li>
+<li>As a player I want start button so that I can start the game when I'm ready.</li>
+<li>As a creator I want background image so that my game is nice looking.</li>
+<li>As a player I want obstacles so that there is more to do in the game.</li>
 </ol>
 <h3>Burndown chart</h3>
 <h2>Scrum 1</h2>
