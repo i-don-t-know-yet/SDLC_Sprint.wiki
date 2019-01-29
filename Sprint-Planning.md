@@ -14,3 +14,4 @@
 <li>As a player I want obstacles so that there is more to do in the game.</li>
 </ol>
 <h3>Burndown chart</h3>
+<img src="SDLC_Sprint/burndown_1.png"> 
