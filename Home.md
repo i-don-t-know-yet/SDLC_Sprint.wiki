@@ -14,28 +14,3 @@
 <li>As a player I want obstacles so that there is more to do in the game.</li>
 </ol>
 <h3>Burndown chart</h3>
-<h2>Scrum 1</h2>
-<h3>Photo of standup</h3>
-<h3>Objectives</h3>
-<h3>Who does what?</h3>
-<h2>Scrum 2</h2>
-<h3>Photo of standup</h3>
-<h3>Review of progress</h3>
-<h3>Blocking issues</h3>
-<h3>Objectives</h3>
-<h3>Who does what?</h3>
-<h2>Scrum 3</h2>
-<h3>Photo of standup</h3>
-<h3>Review of progress</h3>
-<h3>Blocking issues</h3>
-<h3>Objectives</h3>
-<h3>Who does what?</h3>
-<h2>Sprint review</h2>
-<h3>Demo minimum viable product</h3>
-<h3>Humble brag about code / design</h3>
-<h3>Sprint retrospective on process / group work</h3>
-<ol>
-<li>Good</li>
-<li>Tweek</li>
-<li>Jettison</li>
-</ol>
