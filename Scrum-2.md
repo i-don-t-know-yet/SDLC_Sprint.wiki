@@ -11,6 +11,7 @@ Completed User Stories
 <h3>Blocking issues</h3>
 <ol>
 <li> Having trouble changing direction that the sprite is facing.</li>
+</ol>
 <h3>Objectives</h3>
 <ol>
 <li> Complete user story; As as a player, I want obstacles so that there is more to do in the game.</li>
