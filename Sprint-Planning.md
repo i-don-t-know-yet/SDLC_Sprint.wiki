@@ -18,4 +18,4 @@
 <li>As a player, I want collision detection, so that my sprite doesn't get lost off of the screen.</li>
 </ol>
 <h3>Burndown chart</h3>
-<img src="https://i.postimg.cc/sxLv3Q5p/Screen-Shot-2019-02-04-at-8-31-53-AM.png"> 
+<img src="https://i.postimg.cc/j5R3tCh3/burndownchart2.png"> 
