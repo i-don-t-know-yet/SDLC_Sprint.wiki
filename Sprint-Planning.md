@@ -14,4 +14,4 @@
 <li>As a player I want obstacles so that there is more to do in the game.</li>
 </ol>
 <h3>Burndown chart</h3>
-<img src="https://i.postimg.cc/SsRmB2tN/burndown-1.png"> 
+<img src="https://i.postimg.cc/sxLv3Q5p/Screen-Shot-2019-02-04-at-8-31-53-AM.png"> 
