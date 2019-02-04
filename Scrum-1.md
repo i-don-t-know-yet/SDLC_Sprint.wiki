@@ -13,4 +13,4 @@ For this Scrum:
 <ul>Cam: Work on Background Image</ul>
 <ul>Shiqiao: Work on Moveable Sprite</ul>
 <ul>Ian: Help Shiqiao</ul>
-<ul>Kseg: Help Cam</ul>
+<ul>Kaden: Help Cam</ul>
