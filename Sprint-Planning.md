@@ -14,4 +14,4 @@
 <li>As a player I want obstacles with collision detection so that there is something to avoid in the game.</li>
 </ol>
 <h3>Burndown chart</h3>
-<img src="https://i.postimg.cc/j5R3tCh3/burndownchart2.png"> 
+<img src="https://i.postimg.cc/J4p3g4dy/Screen-Shot-2019-02-06-at-10-25-14-PM.png"> 
