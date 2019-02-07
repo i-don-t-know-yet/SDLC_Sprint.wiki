@@ -2,7 +2,7 @@
 <h3>Photo of standup</h3>
 <img src="https://i.postimg.cc/rs80w2d9/scrumtwo.jpg">
 <h3>Review of progress</h3>
-Completed User Stories
+Completed User Stories:
 <ol>
 <li> As a player I want moveable sprites so that the game is not boring.</li>
 <li> As a player I want start button so that I can start the game when I'm ready.</li>
