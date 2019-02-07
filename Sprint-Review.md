@@ -6,6 +6,17 @@
 <h3>Sprint retrospective on process / group work</h3>
 <ol>
 <li>Good</li>
+<ul>
+<li>Incremental Nature of Sprint: We were able to adapt to obstacles as we went along.</li>
+<li>Separate Roles: We were able to divide work more easily with different types of roles.</li>
+</ul>
 <li>Tweek</li>
+<ul>
+<li>User Stories: Next time, we would make more precise user stories so that we don't feel the need to add more as we go along.</li>
+<li>Managing Time: We'd also try to get more coding done in class, because it's easier to code as a team together than when we've all gone home.</li>
+</ul>
 <li>Jettison</li>
+<ul>
+<li>More Than Two Computers: We'd jettison the third computer for a code helper, as having three different devices and three different versions of the code was frustrating. Limiting the code to being on only two computers would help avoid branching and streamline fusing the code together when uploaded.</li>
+</ul>
 </ol>
