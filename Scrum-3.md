@@ -1,6 +1,6 @@
 <h2>Scrum 3</h2>
 <h3>Photo of standup</h3>
-<img> src = "https://i.postimg.cc/d3zWFZwm/scrum3.jpg" </img>
+<img src = "https://i.postimg.cc/d3zWFZwm/scrum3.jpg">
 <h3>Review of progress</h3>
 Completed User Stories:
 <ol>
